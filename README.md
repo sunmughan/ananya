@@ -235,3 +235,11 @@ Thanks to all the developers who have contributed code, ideas, and emotion to th
 <div align="center">
   <sub>Built with ❤️ by Grishma Mahorkar for digital companionship</sub>
 </div>
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
